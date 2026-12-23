@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shaik Fathima Zakiya | Frontend Developer</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Manrope:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+
+    <!-- ===== NAVIGATION BAR ===== -->
+    <header class="top">
+      <a class="brand" href="#home"><b>SZ</b><span>Shaik Fathima Zakiya</span></a>
+      <button id="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="menu">☰</button>
+      <nav id="menu">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a
+        ><a href="#projects">Projects</a><a href="#contact">Contact</a
+        ><button id="theme" type="button" aria-label="Toggle light or dark theme">◐</button
+        ><a class="btn" href="#contact">Let’s Talk</a>
+      </nav>
+    </header>
+    <main>
+
+      <!-- ===== HOME (introduction) ===== -->
+      <section id="home" class="hero">
+        <div class="reveal">
+          <p>Hello, I’m</p>
+          <h1>Shaik Fathima Zakiya</h1>
+          <p class="role">Frontend Developer</p>
+          <p>
+            I’m an aspiring Frontend Developer passionate about creating beautiful, responsive, and
+            user-friendly websites. I enjoy transforming ideas into interactive digital experiences
+            using modern web technologies.
+          </p>
+          <p>
+            <a class="btn" href="resume.pdf" download="Zakiya_Resume.pdf">Download Resume</a>
+            <a class="btn ghost" href="#projects">View My Projects</a>
+          </p>
+          <p>
+            <a class="icon" href="https://github.com/zakiya3037" aria-label="GitHub"
+              ><svg viewBox="0 0 16 16" width="22" height="22" fill="currentColor">
+                <path
+                  d="M8 0a8 8 0 0 0-2.5 15.6c.4.1.5-.2.5-.4v-1.4c-2.2.5-2.7-1-2.7-1-.4-.9-.9-1.2-.9-1.2-.7-.5.1-.5.1-.5.8.1 1.2.8 1.2.8.7 1.2 1.9.9 2.3.7.1-.5.3-.9.5-1.1-1.8-.2-3.6-.9-3.6-4 0-.9.3-1.600.8-2.1-.1-.2-.4-1 .1-2.100 0 0 .7-.2 2.2.8a7.500 7.500 0 0 1 4 0c1.500-1 2.200-.8 2.200-.8.4 1.1.2 1.900.1 2.100.5.6.8 1.3.8 2.1 0 3.100-1.9 3.800-3.600 4 .3.3.5.8.5 1.500v2.200c0 .2.100.5.600.4A8 8 0 0 0 8 0Z"
+                /></svg></a
+            ><a
+              class="icon"
+              href="https://www.linkedin.com/in/fathima-zakiya-shaik-591795441"
+              aria-label="LinkedIn"
+              >in</a
+            >
+          </p>
+        </div>
+        <div class="portrait reveal" aria-hidden="true"></div>
+      </section>
+
+      <!-- ===== ABOUT ME, EDUCATION AND LANGUAGES ===== -->
+      <section id="about">
+        <h2>About Me</h2>
+        <div class="two">
+          <div class="reveal">
+            <p>
+              I’m a B.Tech graduate in Artificial Intelligence and Data Science with a strong
+              interest in frontend development. I enjoy building interactive websites, solving
+              problems, and continuously improving my development skills through practical projects.
+            </p>
+          </div>
+          <div class="card reveal">
+            <h3>Education</h3>
+            <p>
+              B.Tech, Artificial Intelligence and Data Science<br />Jawaharlal Nehru Technological
+              University, Anantapur (JNTUA), Andhra Pradesh<br /><strong>81.17%</strong
+              ><br />Graduated: 2025
+            </p>
+            <h3>Languages</h3>
+            <p>Telugu, Hindi, English</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== SKILLS ===== -->
+      <section id="skills">
+        <h2>Skills</h2>
+        <div class="grid">
+          <article class="card reveal">
+            <h3>🎨 Frontend</h3>
+            <ul class="tags">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript (ES6+)</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <h3>🛠 Development tools</h3>
+            <ul class="tags">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>Visual Studio Code</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===== PROJECTS (copy one card to add a project) ===== -->
+      <section id="projects">
+        <h2>Projects</h2>
+        <div class="carousel">
+          <button class="arrow" id="prev" aria-label="Previous projects">‹</button>
+          <div id="track" tabindex="0">
+            <!-- Project 1: Admin Dashboard -->
+            <article class="card">
+              <img src="images/admin-dashboard.png" alt="Admin Dashboard screenshot" />
+              <h3>Admin Dashboard</h3>
+              <p>
+                Responsive dashboard with sidebar navigation, project cards, announcements and a
+                plum-and-pink theme.
+              </p>
+              <div class="links">
+                <a
+                  class="btn"
+                  href="https://zakiya3037.github.io/admin-dashboard/"
+                  target="_blank"
+                  rel="noopener"
+                  >Live Demo</a
+                >
+                <a
+                  class="btn ghost"
+                  href="https://github.com/zakiya3037/admin-dashboard"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub</a
+                >
+              </div>
+            </article>
+            <!-- Project 2: Calculator -->
+            <article class="card">
+              <img src="images/Calculator-App.png" alt="Calculator screenshot" />
+              <h3>Calculator</h3>
+              <p>
+                Calculator with the four basic operations, percentage, hover effects and keyboard
+                support.
+              </p>
+              <div class="links">
+                <a
+                  class="btn"
+                  href="https://zakiya3037.github.io/Calculator-App/"
+                  target="_blank"
+                  rel="noopener"
+                  >Live Demo</a
+                >
+                <a
+                  class="btn ghost"
+                  href="https://github.com/zakiya3037/Calculator-App"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub</a
+                >
+              </div>
+            </article>
+            <!-- Project 3: Etch-a-Sketch -->
+            <article class="card">
+              <img src="images/Etch-a-Sketch.png" alt="Etch-a-Sketch screenshot" />
+              <h3>Etch-a-Sketch</h3>
+              <p>
+                Drawing pad with random colours and a grid you can resize from 1 to 100 squares per
+                side.
+              </p>
+              <div class="links">
+                <a
+                  class="btn"
+                  href="https://zakiya3037.github.io/Etch-a-Sketch/"
+                  target="_blank"
+                  rel="noopener"
+                  >Live Demo</a
+                >
+                <a
+                  class="btn ghost"
+                  href="https://github.com/zakiya3037/Etch-a-Sketch"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub</a
+                >
+              </div>
+            </article>
+            <!-- Project 4: Form Validation -->
+            <article class="card">
+              <img src="images/form-validation.png" alt="Form Validation screenshot" />
+              <h3>Form Validation</h3>
+              <p>Account sign-up form that validates email, country, postal code and password.</p>
+              <div class="links">
+                <a
+                  class="btn"
+                  href="https://zakiya3037.github.io/form-validation/"
+                  target="_blank"
+                  rel="noopener"
+                  >Live Demo</a
+                >
+                <a
+                  class="btn ghost"
+                  href="https://github.com/zakiya3037/form-validation"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub</a
+                >
+              </div>
+            </article>
+            <!-- Project 5: Tic Tac Toe -->
+            <article class="card">
+              <img src="images/tic-tac-toe.png" alt="Tic Tac Toe screenshot" />
+              <h3>Tic Tac Toe</h3>
+              <p>Pastel two-player game with custom player names, win detection and restart.</p>
+              <div class="links">
+                <a
+                  class="btn"
+                  href="https://zakiya3037.github.io/tic-tac-toe/"
+                  target="_blank"
+                  rel="noopener"
+                  >Live Demo</a
+                >
+                <a
+                  class="btn ghost"
+                  href="https://github.com/zakiya3037/tic-tac-toe"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub</a
+                >
+              </div>
+            </article>
+            <!-- Project 6: Sign Up Form -->
+            <article class="card">
+              <img src="images/signup-form.png" alt="Sign Up Form screenshot" />
+              <h3>Sign Up Form</h3>
+              <p>
+                Sign-up page for a modest fashion brand, with password show/hide and a two-column
+                form layout.
+              </p>
+              <div class="links">
+                <a
+                  class="btn"
+                  href="https://zakiya3037.github.io/signup-form/"
+                  target="_blank"
+                  rel="noopener"
+                  >Live Demo</a
+                >
+                <a
+                  class="btn ghost"
+                  href="https://github.com/zakiya3037/signup-form"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub</a
+                >
+              </div>
+            </article>
+            <!-- Project 7: Rock Paper Scissors -->
+            <article class="card">
+              <img src="images/Rock-Paper-Scissor.png" alt="Rock Paper Scissors screenshot" />
+              <h3>Rock Paper Scissors</h3>
+              <p>Play against the computer; the first to reach three points wins.</p>
+              <div class="links">
+                <a
+                  class="btn"
+                  href="https://zakiya3037.github.io/Rock-Paper-Scissor/"
+                  target="_blank"
+                  rel="noopener"
+                  >Live Demo</a
+                >
+                <a
+                  class="btn ghost"
+                  href="https://github.com/zakiya3037/Rock-Paper-Scissor"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub</a
+                >
+              </div>
+            </article>
+            <!-- Project 8: Shopping List -->
+            <article class="card">
+              <img src="images/Shopping-List.png" alt="Shopping List screenshot" />
+              <h3>Shopping List</h3>
+              <p>Add and delete shopping items, with empty entries blocked.</p>
+              <div class="links">
+                <a
+                  class="btn"
+                  href="https://zakiya3037.github.io/Shopping-List/"
+                  target="_blank"
+                  rel="noopener"
+                  >Live Demo</a
+                >
+                <a
+                  class="btn ghost"
+                  href="https://github.com/zakiya3037/Shopping-List"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub</a
+                >
+              </div>
+            </article>
+            <!-- Project 9: Todo Notes -->
+            <article class="card">
+              <img src="images/todo-list.png" alt="Todo Notes screenshot" />
+              <h3>Todo Notes</h3>
+              <p>Notes-style todo app with due dates, priorities and projects.</p>
+              <div class="links">
+                <a
+                  class="btn"
+                  href="https://zakiya3037.github.io/todo-list/"
+                  target="_blank"
+                  rel="noopener"
+                  >Live Demo</a
+                >
+                <a
+                  class="btn ghost"
+                  href="https://github.com/zakiya3037/todo-list"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub</a
+                >
+              </div>
+            </article>
+            <!-- Project 10: My Library -->
+            <article class="card">
+              <img src="images/library.png" alt="My Library screenshot" />
+              <h3>My Library</h3>
+              <p>Book collection manager to add, remove and update reading status.</p>
+              <div class="links">
+                <a
+                  class="btn"
+                  href="https://zakiya3037.github.io/library/"
+                  target="_blank"
+                  rel="noopener"
+                  >Live Demo</a
+                >
+                <a
+                  class="btn ghost"
+                  href="https://github.com/zakiya3037/library"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub</a
+                >
+              </div>
+            </article>
+            <!-- Project 11: Weather App -->
+            <article class="card">
+              <img src="images/weather-app.png" alt="Weather App screenshot" />
+              <h3>Weather App</h3>
+              <p>
+                City search with current conditions, a 24-hour view and a 7-day forecast, with no
+                API key.
+              </p>
+              <div class="links">
+                <a
+                  class="btn"
+                  href="https://zakiya3037.github.io/weather-app/"
+                  target="_blank"
+                  rel="noopener"
+                  >Live Demo</a
+                >
+                <a
+                  class="btn ghost"
+                  href="https://github.com/zakiya3037/weather-app"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub</a
+                >
+              </div>
+            </article>
+            <!-- Project 12: Saffron Table -->
+            <article class="card">
+              <img src="images/Restaurant-page.png" alt="Saffron Table screenshot" />
+              <h3>Saffron Table</h3>
+              <p>
+                Dark, elegant website for an Indian restaurant with a full-width design and menu.
+              </p>
+              <div class="links">
+                <a
+                  class="btn"
+                  href="https://zakiya3037.github.io/Restaurant-page/"
+                  target="_blank"
+                  rel="noopener"
+                  >Live Demo</a
+                >
+                <a
+                  class="btn ghost"
+                  href="https://github.com/zakiya3037/Restaurant-page"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub</a
+                >
+              </div>
+            </article>
+          </div>
+          <button class="arrow" id="next" aria-label="Next projects">›</button>
+        </div>
+        <div id="dots"></div>
+      </section>
+
+      <!-- ===== CONTACT DETAILS ===== -->
+      <section id="contact">
+        <div class="two">
+          <div class="reveal">
+            <h2>Let’s Work Together</h2>
+            <p>Have an opportunity or a project idea? I’d love to hear from you.</p>
+            <p>
+              Email: <a href="mailto:fathimazakiya37@gmail.com">fathimazakiya37@gmail.com</a
+              ><br />Phone: <a href="tel:+919346495758">9346495758</a><br /><a
+                href="https://github.com/zakiya3037"
+                >github.com/zakiya3037</a
+              >
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+      <a class="brand" href="#home"><b>SZ</b><span>Shaik Fathima Zakiya</span></a>
+      <p>© <span id="year"></span> Shaik Fathima Zakiya</p>
+      <p>
+        <a class="icon" href="https://github.com/zakiya3037" aria-label="GitHub"
+          ><svg viewBox="0 0 16 16" width="22" height="22" fill="currentColor">
+            <path
+              d="M8 0a8 8 0 0 0-2.5 15.6c.4.1.5-.2.5-.4v-1.4c-2.2.5-2.7-1-2.7-1-.4-.9-.9-1.2-.9-1.2-.7-.5.1-.5.1-.5.8.1 1.2.8 1.2.8.7 1.2 1.9.9 2.3.7.1-.5.3-.9.5-1.1-1.8-.2-3.6-.9-3.6-4 0-.9.3-1.600.8-2.1-.1-.2-.4-1 .1-2.100 0 0 .7-.2 2.2.8a7.500 7.500 0 0 1 4 0c1.500-1 2.200-.8 2.200-.8.4 1.1.2 1.900.1 2.100.5.6.8 1.3.8 2.1 0 3.100-1.9 3.800-3.600 4 .3.3.5.8.5 1.500v2.200c0 .2.100.5.600.4A8 8 0 0 0 8 0Z"
+            /></svg></a
+        ><a
+          class="icon"
+          href="https://www.linkedin.com/in/fathima-zakiya-shaik-591795441"
+          aria-label="LinkedIn"
+          >in</a
+        >
+      </p>
+      <a class="btn ghost" href="#home">Back to Top</a>
+    </footer>
+
+    <!-- ===== JAVASCRIPT ===== -->
+    <script src="js/script.js"></script>
+  </body>
+</html>

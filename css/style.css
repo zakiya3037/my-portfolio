@@ -1,0 +1,92 @@
+
+:root{--maroon:#800020;--red:#b3133b;--bg:#0a0a0a;--text:#fff;--card:#242124;--muted:#b8b8b8}
+:root.light{--bg:#fff;--text:#0a0a0a;--card:#f7eef0;--muted:#4f484a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden}
+h1,h2,.brand b{font-family:"Cormorant Garamond",serif;line-height:1.05}
+h1{font-size:clamp(2.6rem,7vw,5.2rem);text-transform:uppercase;overflow-wrap:anywhere}
+h2{font-size:clamp(2.2rem,5vw,3.2rem);margin-bottom:1.5rem}
+h2::after{content:"";display:block;width:70px;height:3px;background:var(--red);margin-top:.5rem}
+p{margin-bottom:1rem;color:var(--muted)}a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;color:var(--text)}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.top{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:.8rem 4%;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid #80002066}
+.brand{display:inline-flex;gap:.7rem;align-items:center;font-weight:600}
+.brand b{background:var(--maroon);color:#fff;border-radius:50%;width:44px;height:44px;display:grid;place-items:center}
+nav{display:flex;gap:1.3rem;align-items:center}
+nav>a:not(.btn){border-bottom:2px solid transparent}nav>a.active{border-color:var(--red)}
+#menu-btn{display:none;background:none;border:0;font-size:1.7rem}
+#theme{background:none;border:0;font-size:1.3rem}
+.btn{display:inline-block;background:var(--maroon);color:#fff;border:1px solid var(--red);border-radius:4px;padding:.65rem 1.4rem;font-weight:600;margin:0 .4rem .5rem 0;transition:.25s}
+button.btn{color:#fff}
+.btn:hover{background:var(--red);transform:translateY(-2px);box-shadow:0 8px 24px #b3133b66}
+.ghost{background:transparent;color:var(--text)}.ghost:hover{color:#fff}
+section{max-width:1400px;margin:auto;padding:5rem 5%}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:3rem;align-items:center;min-height:88vh;background:radial-gradient(circle at 80% 45%,#80002077,transparent 45%)}
+.role{color:var(--red);font-size:1.5rem;font-weight:800}
+.portrait{justify-self:center;width:min(360px,85%);border:1px solid var(--red);border-radius:200px 200px 8px 8px;padding:12px;box-shadow:0 0 70px #80002088}
+.portrait img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:190px 190px 4px 4px}
+.icon{display:inline-grid;place-items:center;width:44px;height:44px;border:1px solid var(--maroon);border-radius:50%;margin-right:.6rem;font-weight:800}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:1.5rem}
+.card{background:var(--card);border:1px solid #80002066;border-radius:10px;padding:1.5rem;transition:border-color .3s,box-shadow .3s}
+.card:hover{border-color:var(--red);box-shadow:0 0 30px #80002066}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:.8rem 0}
+.tags li{border:1px solid var(--maroon);border-radius:4px;padding:.1rem .65rem;font-size:.85rem}
+.carousel{display:flex;align-items:center;gap:.6rem}
+#track{--n:5;flex:1;min-width:0;display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none}
+#track .card{flex:0 0 calc((100% - (var(--n) - 1)*1rem)/var(--n));min-width:0;display:flex;flex-direction:column;padding:1rem;scroll-snap-align:start}
+#track img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:6px;margin-bottom:.8rem}
+#track p{font-size:.9rem}#track .links{margin-top:auto}#track .btn{padding:.4rem .8rem;font-size:.85rem}
+.arrow{flex:none;width:42px;height:42px;border-radius:50%;border:1px solid var(--red);background:var(--card);font-size:1.6rem;line-height:1}
+.arrow:disabled{opacity:.3;cursor:default}
+#dots{display:flex;justify-content:center;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+#dots button{width:10px;height:10px;border-radius:5px;border:0;background:#80002088}
+#dots button[aria-current="true"]{width:28px;background:var(--red)}
+form{display:flex;flex-direction:column}
+input,textarea{font:inherit;width:100%;background:var(--bg);color:var(--text);border:1px solid #777;border-radius:4px;padding:.6rem}
+small{color:#ff6b86;min-height:1.5em}.light small{color:var(--red)}
+footer{text-align:center;padding:3rem 5%;border-top:1px solid var(--maroon)}
+.js .reveal{opacity:0;transform:translateY(24px);transition:.6s}.js .reveal.show{opacity:1;transform:none}
+@media(max-width:1300px){#track{--n:4}}
+@media(max-width:1050px){#track{--n:3}.brand span{display:none}footer .brand span{display:inline}}
+@media(max-width:800px){#menu-btn{display:block}nav{display:none;width:100%;flex-direction:column;padding:1rem 0}nav.open{display:flex}.hero,.two{grid-template-columns:1fr}#track{--n:2}}
+@media(max-width:560px){#track{--n:1}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.js .reveal{opacity:1;transform:none}}
+.monogram{display:grid;place-items:center;aspect-ratio:4/5;border-radius:190px 190px 4px 4px;background:radial-gradient(circle at 50% 35%,var(--red),var(--maroon) 45%,#242124);color:#fff;font:700 6rem "Cormorant Garamond",serif}
+
+/* Monogram in place of a photo */
+.portrait{aspect-ratio:4/5;display:grid;place-items:center;background:linear-gradient(160deg,var(--maroon),#0a0a0a) content-box}
+.portrait b{font:700 clamp(4rem,9vw,7rem) "Cormorant Garamond",serif;color:#fff}
+/* Project cards aligned row by row */
+#track{--n:4;align-items:stretch;padding:4px 0}
+#track .card h3{font-size:1.05rem;line-height:1.4;min-height:2.8em;display:flex;align-items:center}
+#track .card p{flex:1;margin:.5rem 0}
+#track .tags{flex-wrap:nowrap;margin:0 0 .8rem}
+#track .tags li{white-space:nowrap}
+#track .links{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin-top:0}
+#track .btn{margin:0;padding:.5rem .25rem;text-align:center;white-space:nowrap}
+#track img{object-position:top center;flex:none}
+@media(max-width:1300px){#track{--n:3}}
+@media(max-width:950px){#track{--n:2}}
+@media(max-width:620px){#track{--n:1}}
+
+/* Plain space beside the introduction */
+.portrait{background:none;border:0;box-shadow:none}
+@media(max-width:800px){.portrait{display:none}}
+/* Skill hover */
+#skills .tags li{cursor:default;transition:background .2s,color .2s,transform .2s,box-shadow .2s}
+#skills .tags li:hover{background:var(--maroon);border-color:var(--red);color:#fff;transform:translateY(-3px);box-shadow:0 6px 16px #b3133b66}
+
+/* Hover effect on every button */
+button,.btn,.icon{transition:transform .2s,box-shadow .2s,background-color .2s,color .2s}
+button:not(:disabled):hover,.btn:hover,.icon:hover{transform:translateY(-3px);box-shadow:0 8px 22px #b3133b88}
+.ghost:hover,.icon:hover,.arrow:not(:disabled):hover,#dots button:hover{background:var(--red);color:#fff}
+#theme,#menu-btn{width:42px;height:42px;border-radius:50%}
+#theme:hover,#menu-btn:hover{background:var(--maroon);color:#fff}
+
+/* Contact details only */
+#contact .two{grid-template-columns:1fr;text-align:center}
+#contact h2::after{margin-inline:auto}
+#contact a{overflow-wrap:anywhere}
